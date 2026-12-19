@@ -1,0 +1,140 @@
+@font-face{/*Headings*/
+	font-family: Antique-Olive-Std-Nord;
+	src: url(Antique-Olive-Std-Nord-Italic.otf);
+}
+
+/*Element Selectors*/
+*{
+	background-color: black;
+}
+
+button{
+	background-color: #ffd700;
+	border-color: gold;
+	border-style: outset;
+	border-width: 5px;
+	color: black;
+	
+	width: 200px;
+	height: 50px;
+	font-size: 1.3em;
+	font-weight: bold;
+
+}
+button:hover{
+	border-color: #51008f;
+	color: #ebd1ff;
+	background-color: #6100bb;
+}
+
+a{
+	background: none;
+	text-decoration: none;
+	color: black;
+}
+
+h1{
+	font-family: Antique-Olive-Std-Nord;
+	background: -webkit-linear-gradient(#ffd700, #ffd722, #012);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+}
+
+p{color:white;}
+
+/*Gobals*/
+
+.userScreen{
+	display: grid;
+	justify-content: center;
+	text-align: center;
+	
+}
+
+
+
+/*Starter Screen*/
+/*------------------------------*/
+#welcomeScreen{
+	/*display: flex;
+	justify-content: center;
+	align-items: center;*/
+
+}
+#welcomeScreen img{
+	width: 45em;
+	height: auto;
+	
+	margin: 35px;
+
+}
+
+
+
+
+/*Racer Screen*/
+
+input{
+	background-color: gray;
+	
+	width: 300px;
+	height: 20px;
+}
+
+#chooseScreen{
+	display: flex;
+	height: 70%;
+}
+#chooseScreen:after{
+	content: "";
+	display: table;
+	clear: both;
+}
+
+.col{
+	float: left;
+	width: 50%;
+	flex: 50%;
+}
+
+#chooseMeBTN{
+	background-color: #ffd700;
+	border-color: gold;
+	border-style: outset;
+	border-width: 5px;
+	color: black;
+	
+	width: 200px;
+	height: 50px;
+	font-size: 1.3em;
+	font-weight: bold;
+	padding: 3px;
+}
+
+#chooseMeBTN:hover{
+	border-color: #51008f;
+	color: #ebd1ff;
+	background-color: #6100bb;
+}
+
+
+#chooseScreen img{
+	width: 20em;
+	height: 190px;
+	
+	border-style: outset;
+	border-width: 5px;
+	border-color: gold;
+	border-radius: 2px
+}
+
+#racerScreen h2, #carScreen h2{
+	color: gold;
+}
+
+
+/*Race Screen*/
+
+
+
+
